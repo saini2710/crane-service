@@ -1,26 +1,26 @@
 /* ==========================================================================
-   SAINI CRANE SERVICE - INDUSTRIAL RED & WHITE THEME
+   SAINI CRANE SERVICE - INDUSTRIAL ROYAL BLUE & WHITE THEME
    ========================================================================== */
 
 :root {
-  /* Core Red & White Brand Palette */
-  --brand-red: #C8102E;          /* Primary Industrial Crimson */
-  --brand-red-dark: #9E0B22;     /* Deep Hover Crimson */
-  --brand-red-bright: #E11D38;   /* Highlight Red */
-  --brand-red-light: #F87171;    /* Red Accent on Dark Surfaces */
-  --brand-red-soft: #FEF2F2;     /* Blush White Surface */
-  --brand-red-tint: #FEE2E2;     /* Soft Rose Badge/Icon Tint */
-  --brand-red-border: #FECACA;   /* Subtle Red Border */
+  /* Core Blue & White Brand Palette */
+  --brand-red: #0B5ED7;          /* Primary Royal Blue */
+  --brand-red-dark: #084298;     /* Deep Hover Royal Blue */
+  --brand-red-bright: #2563EB;   /* Highlight Blue */
+  --brand-red-light: #60A5FA;    /* Blue Accent on Dark Surfaces */
+  --brand-red-soft: #EFF6FF;     /* Ice White Surface */
+  --brand-red-tint: #DBEAFE;     /* Soft Sky Badge/Icon Tint */
+  --brand-red-border: #BFDBFE;   /* Subtle Blue Border */
 
   /* Neutral High-Contrast Surfaces */
-  --top-bar-bg: #B50E29;         /* Deep Crimson Top Bar */
+  --top-bar-bg: #0948A6;         /* Deep Royal Blue Top Bar */
   --top-bar-text: #FFFFFF;
-  --primary-dark: #18181B;       /* Rich Charcoal Headings / Footer Accent */
-  --primary-navy: #27272A;       /* Supporting Neutral Dark */
-  --primary-surface: #3F3F46;    /* Strong Secondary Text */
-  --footer-bg: #111114;          /* Deep Charcoal Footer Anchor */
+  --primary-dark: #0F172A;       /* Deep Slate Navy Headings / Footer Accent */
+  --primary-navy: #1E293B;       /* Supporting Neutral Dark */
+  --primary-surface: #334155;    /* Strong Secondary Text */
+  --footer-bg: #0B1220;          /* Deep Navy Footer Anchor */
 
-  /* Back-compat aliases mapped cleanly to Red/White */
+  /* Back-compat aliases mapped cleanly to Blue/White */
   --accent-cyan: var(--brand-red);
   --accent-teal: var(--brand-red-dark);
   --accent-cyan-light: var(--brand-red-light);
@@ -28,29 +28,29 @@
 
   /* Backgrounds & Borders */
   --bg-white: #FFFFFF;
-  --bg-light: #F9F8F8;           /* Warm Crisp Off-White */
-  --bg-subtle: #F4F4F5;
-  --border-color: #E4E4E7;
-  --border-subtle: #EFEFF1;
+  --bg-light: #F8FAFC;           /* Warm Crisp Off-White */
+  --bg-subtle: #F1F5F9;
+  --border-color: #E2E8F0;
+  --border-subtle: #EDF2F7;
 
   /* Typography Colors */
-  --text-dark: #18181B;
-  --text-body: #3F3F46;
-  --text-muted: #52525B;
+  --text-dark: #0F172A;
+  --text-body: #334155;
+  --text-muted: #475569;
   --text-light: #FFFFFF;
-  --text-light-muted: #A1A1AA;
+  --text-light-muted: #94A3B8;
 
   /* Fonts */
   --font-heading: 'Barlow', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
   /* Elevation & Shape */
-  --shadow-xs: 0 1px 2px rgba(24, 24, 27, 0.05);
-  --shadow-sm: 0 2px 6px rgba(24, 24, 27, 0.06);
-  --shadow-md: 0 8px 20px -4px rgba(24, 24, 27, 0.08), 0 2px 6px -2px rgba(24, 24, 27, 0.04);
-  --shadow-lg: 0 16px 32px -6px rgba(24, 24, 27, 0.12), 0 4px 10px -4px rgba(24, 24, 27, 0.06);
-  --shadow-xl: 0 24px 48px -12px rgba(24, 24, 27, 0.22);
-  --shadow-red: 0 8px 22px -4px rgba(200, 16, 46, 0.35);
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 20px -4px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 16px 32px -6px rgba(15, 23, 42, 0.12), 0 4px 10px -4px rgba(15, 23, 42, 0.06);
+  --shadow-xl: 0 24px 48px -12px rgba(15, 23, 42, 0.22);
+  --shadow-red: 0 8px 22px -4px rgba(11, 94, 215, 0.35);
 
   --radius-sm: 8px;
   --radius-md: 12px;
@@ -63,12 +63,14 @@
 /* ==========================================================================
    ICON TINT UTILITIES (Exact CSS Filters for CurrentColor Black SVGs)
    ========================================================================== */
+.icon-blue,
 .icon-red {
-  filter: brightness(0) saturate(100%) invert(33%) sepia(50%) saturate(2401%) hue-rotate(324deg) brightness(72%) contrast(131%);
+  filter: brightness(0) saturate(100%) invert(29%) sepia(92%) saturate(1933%) hue-rotate(206deg) brightness(83%) contrast(105%);
 }
 
+.icon-blue-light,
 .icon-red-light {
-  filter: brightness(0) saturate(100%) invert(57%) sepia(52%) saturate(4050%) hue-rotate(324deg) brightness(118%) contrast(95%);
+  filter: brightness(0) saturate(100%) invert(71%) sepia(65%) saturate(5463%) hue-rotate(198deg) brightness(113%) contrast(102%);
 }
 
 .icon-white {
@@ -184,26 +186,26 @@ button {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #DC2626 0%, #C8102E 100%);
+  background: linear-gradient(135deg, #2563EB 0%, #0B5ED7 100%);
   color: #FFFFFF;
   box-shadow: var(--shadow-red);
 }
 
 .btn-primary:hover {
-  background: linear-gradient(135deg, #B91C1C 0%, #9E0B22 100%);
+  background: linear-gradient(135deg, #1D4ED8 0%, #084298 100%);
   color: #FFFFFF;
   transform: translateY(-2px);
-  box-shadow: 0 10px 26px -4px rgba(200, 16, 46, 0.45);
+  box-shadow: 0 10px 26px -4px rgba(11, 94, 215, 0.45);
 }
 
 .btn-teal {
-  background: linear-gradient(135deg, #C8102E 0%, #9E0B22 100%);
+  background: linear-gradient(135deg, #0B5ED7 0%, #084298 100%);
   color: #FFFFFF;
   box-shadow: var(--shadow-red);
 }
 
 .btn-teal:hover {
-  background: linear-gradient(135deg, #9E0B22 0%, #7F091B 100%);
+  background: linear-gradient(135deg, #084298 0%, #07357A 100%);
   color: #FFFFFF;
   transform: translateY(-2px);
 }
@@ -308,8 +310,8 @@ button {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background-color: #FF4D5E;
-  box-shadow: 0 0 0 3px rgba(255, 77, 94, 0.32);
+  background-color: #38BDF8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.32);
   flex-shrink: 0;
 }
 
@@ -552,7 +554,7 @@ button {
 .hero {
   position: relative;
   background:
-    linear-gradient(122deg, rgba(17, 17, 20, 0.92) 0%, rgba(127, 9, 27, 0.80) 58%, rgba(200, 16, 46, 0.68) 100%),
+    linear-gradient(122deg, rgba(11, 18, 32, 0.92) 0%, rgba(7, 53, 122, 0.80) 58%, rgba(11, 94, 215, 0.68) 100%),
     url('../images/slider4.jpg') center/cover no-repeat;
   color: var(--bg-white);
   padding: 4.5rem 0 7.25rem;
@@ -600,7 +602,7 @@ button {
 }
 
 .hero-title span {
-  color: #FCA5A5;
+  color: #93C5FD;
   position: relative;
 }
 
@@ -684,7 +686,7 @@ button {
 .page-banner {
   position: relative;
   background:
-    linear-gradient(125deg, rgba(17, 17, 20, 0.92) 0%, rgba(158, 11, 34, 0.82) 100%),
+    linear-gradient(125deg, rgba(11, 18, 32, 0.92) 0%, rgba(8, 66, 152, 0.82) 100%),
     url('../images/slider4.jpg') center/cover no-repeat;
   color: var(--bg-white);
   padding: 4rem 0;
@@ -715,7 +717,7 @@ button {
 }
 
 .breadcrumbs a {
-  color: #FCA5A5;
+  color: #93C5FD;
   font-weight: 600;
 }
 
@@ -878,7 +880,7 @@ button {
   position: absolute;
   top: 12px;
   left: 12px;
-  background: rgba(24, 24, 27, 0.82);
+  background: rgba(15, 23, 42, 0.82);
   color: #FFFFFF;
   backdrop-filter: blur(6px);
   border: 1px solid rgba(255, 255, 255, 0.2);
@@ -897,7 +899,7 @@ button {
   right: 10px;
   width: 40px;
   height: 40px;
-  background: linear-gradient(135deg, #DC2626 0%, #C8102E 100%);
+  background: linear-gradient(135deg, #2563EB 0%, #0B5ED7 100%);
   border-radius: var(--radius-sm);
   display: flex;
   align-items: center;
@@ -1171,7 +1173,7 @@ button {
   position: absolute;
   bottom: -18px;
   left: -18px;
-  background: linear-gradient(135deg, #DC2626 0%, #9E0B22 100%);
+  background: linear-gradient(135deg, #2563EB 0%, #084298 100%);
   color: #FFFFFF;
   padding: 1.35rem 1.6rem;
   border-radius: var(--radius-md);
@@ -1467,7 +1469,7 @@ button {
 .gallery-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(17, 17, 20, 0.9) 0%, rgba(200, 16, 46, 0.35) 60%, transparent 100%);
+  background: linear-gradient(to top, rgba(11, 18, 32, 0.9) 0%, rgba(11, 94, 215, 0.35) 60%, transparent 100%);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -1489,7 +1491,7 @@ button {
 }
 
 .gallery-cat {
-  color: #FCA5A5;
+  color: #93C5FD;
   font-family: var(--font-heading);
   font-size: 0.72rem;
   text-transform: uppercase;
@@ -1503,7 +1505,7 @@ button {
   display: none;
   position: fixed;
   inset: 0;
-  background: rgba(17, 17, 20, 0.94);
+  background: rgba(11, 18, 32, 0.94);
   backdrop-filter: blur(6px);
   z-index: 1000;
   align-items: center;
@@ -1597,7 +1599,7 @@ button {
 .form-control:focus {
   outline: none;
   border-color: var(--brand-red);
-  box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.14);
+  box-shadow: 0 0 0 3px rgba(11, 94, 215, 0.14);
 }
 
 select.form-control {
@@ -1727,11 +1729,11 @@ textarea.form-control {
 }
 
 /* ==========================================================================
-   CALL TO ACTION STRIP (Bold Crimson Red Band)
+   CALL TO ACTION STRIP (Bold Royal Blue Band)
    ========================================================================== */
 .cta-strip {
   position: relative;
-  background: linear-gradient(135deg, #9E0B22 0%, #C8102E 58%, #DC2626 100%);
+  background: linear-gradient(135deg, #084298 0%, #0B5ED7 58%, #2563EB 100%);
   color: #FFFFFF;
   padding: 4.25rem 0;
   overflow: hidden;
@@ -1900,7 +1902,7 @@ textarea.form-control {
 }
 
 .sidebar-help-widget {
-  background: linear-gradient(135deg, #18181B 0%, #27272A 100%);
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
   color: #FFFFFF;
   border-radius: var(--radius-md);
   padding: 2rem 1.5rem;
@@ -1923,13 +1925,13 @@ textarea.form-control {
 }
 
 .sidebar-help-widget p {
-  color: #D4D4D8;
+  color: #CBD5E1;
   font-size: 0.9rem;
   margin-bottom: 1.25rem;
 }
 
 .sidebar-help-widget a.phone-primary {
-  color: #FCA5A5;
+  color: #93C5FD;
   font-family: var(--font-heading);
   font-weight: 800;
   font-size: 1.3rem;
@@ -1952,11 +1954,11 @@ textarea.form-control {
 }
 
 /* ==========================================================================
-   FOOTER (Deep Charcoal Anchor with Bold Crimson Red Accents)
+   FOOTER (Deep Slate Navy Anchor with Royal Blue Accents)
    ========================================================================== */
 .site-footer {
   background: var(--footer-bg);
-  color: #D4D4D8;
+  color: #CBD5E1;
   padding-top: 4.5rem;
   border-top: 4px solid var(--brand-red);
   position: relative;
@@ -1980,7 +1982,7 @@ textarea.form-control {
 .footer-brand p {
   font-size: 0.92rem;
   line-height: 1.65;
-  color: #A1A1AA;
+  color: #94A3B8;
 }
 
 .footer-brand p strong {
@@ -2000,20 +2002,20 @@ textarea.form-control {
   align-items: center;
   gap: 0.45rem;
   padding: 0.42rem 0.88rem;
-  background: rgba(200, 16, 46, 0.16);
-  border: 1px solid rgba(248, 113, 113, 0.4);
+  background: rgba(11, 94, 215, 0.16);
+  border: 1px solid rgba(96, 165, 250, 0.4);
   border-radius: var(--radius-full);
   font-family: var(--font-heading);
   font-size: 0.8rem;
   font-weight: 700;
-  color: #FEE2E2;
+  color: #DBEAFE;
   letter-spacing: 0.02em;
   white-space: nowrap;
   transition: var(--transition);
 }
 
 .cert-badge:hover {
-  background: rgba(200, 16, 46, 0.3);
+  background: rgba(11, 94, 215, 0.3);
   border-color: var(--brand-red-light);
   color: #FFFFFF;
 }
@@ -2052,7 +2054,7 @@ textarea.form-control {
 }
 
 .footer-links a {
-  color: #D4D4D8;
+  color: #CBD5E1;
   font-size: 0.92rem;
   font-weight: 500;
   display: inline-flex;
@@ -2077,7 +2079,7 @@ textarea.form-control {
   align-items: flex-start;
   gap: 0.8rem;
   font-size: 0.91rem;
-  color: #D4D4D8;
+  color: #CBD5E1;
   line-height: 1.55;
 }
 
@@ -2089,7 +2091,7 @@ textarea.form-control {
 }
 
 .footer-contact-item a {
-  color: #FCA5A5;
+  color: #93C5FD;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
@@ -2100,7 +2102,7 @@ textarea.form-control {
 }
 
 .footer-highlight {
-  color: #FCA5A5;
+  color: #93C5FD;
   font-weight: 700;
 }
 
@@ -2112,7 +2114,7 @@ textarea.form-control {
   flex-wrap: wrap;
   gap: 1rem;
   font-size: 0.87rem;
-  color: #A1A1AA;
+  color: #94A3B8;
 }
 
 .footer-bottom strong {
@@ -2120,7 +2122,7 @@ textarea.form-control {
 }
 
 .footer-bottom a {
-  color: #D4D4D8;
+  color: #CBD5E1;
   font-weight: 500;
 }
 
@@ -2149,7 +2151,7 @@ textarea.form-control {
   align-items: center;
   justify-content: center;
   color: #FFFFFF;
-  box-shadow: 0 6px 18px rgba(17, 17, 20, 0.28);
+  box-shadow: 0 6px 18px rgba(11, 18, 32, 0.28);
   transition: var(--transition);
 }
 
@@ -2163,7 +2165,7 @@ textarea.form-control {
 }
 
 .floating-btn.phone {
-  background: linear-gradient(135deg, #DC2626 0%, #C8102E 100%);
+  background: linear-gradient(135deg, #2563EB 0%, #0B5ED7 100%);
 }
 
 .floating-btn:hover {
@@ -2181,7 +2183,7 @@ textarea.form-control {
   height: 100vh;
   background-color: var(--bg-white);
   z-index: 1000;
-  box-shadow: -8px 0 30px rgba(17, 17, 20, 0.2);
+  box-shadow: -8px 0 30px rgba(11, 18, 32, 0.2);
   padding: 1.75rem 1.5rem;
   display: flex;
   flex-direction: column;
@@ -2197,7 +2199,7 @@ textarea.form-control {
 .drawer-overlay {
   position: fixed;
   inset: 0;
-  background-color: rgba(17, 17, 20, 0.65);
+  background-color: rgba(11, 18, 32, 0.65);
   backdrop-filter: blur(3px);
   z-index: 999;
   opacity: 0;
@@ -2564,7 +2566,7 @@ textarea.form-control {
    DIRECT CONTACT / DISPATCH CARD (replaces removed enquiry forms)
    ========================================================================== */
 .contact-direct-card {
-  background: linear-gradient(155deg, #18181B 0%, #27272A 100%);
+  background: linear-gradient(155deg, #0F172A 0%, #1E293B 100%);
   color: #FFFFFF;
   border-radius: var(--radius-lg);
   padding: 2.35rem;
@@ -2580,7 +2582,7 @@ textarea.form-control {
 }
 
 .contact-direct-card > p {
-  color: #D4D4D8;
+  color: #CBD5E1;
   font-size: 0.94rem;
   margin-bottom: 1.5rem;
 }
@@ -2600,8 +2602,8 @@ textarea.form-control {
 }
 
 .direct-call-tile:hover {
-  background: rgba(200, 16, 46, 0.28);
-  border-color: #F87171;
+  background: rgba(11, 94, 215, 0.28);
+  border-color: #60A5FA;
   color: #FFFFFF;
   transform: translateX(3px);
 }
@@ -2616,7 +2618,7 @@ textarea.form-control {
 
 .direct-call-tile .sub {
   font-size: 0.78rem;
-  color: #D4D4D8;
+  color: #CBD5E1;
 }
 
 .direct-map-link {
