@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 76" fill="none">
+  <!-- Industrial Red & White Crane Emblem (Dark Background) -->
+  <g transform="translate(6, 4)">
+    <!-- Base track / Chassis -->
+    <rect x="6" y="48" width="56" height="14" rx="4" fill="#27272A" stroke="#EF4444" stroke-width="1"/>
+    <circle cx="18" cy="55" r="3.5" fill="#F87171"/>
+    <circle cx="34" cy="55" r="3.5" fill="#F87171"/>
+    <circle cx="50" cy="55" r="3.5" fill="#F87171"/>
+    <!-- Cab -->
+    <path d="M14 48 L22 30 L40 30 L46 48 Z" fill="#DC2626"/>
+    <polygon points="25,34 38,34 42,44 22,44" fill="#FFFFFF" opacity="0.96"/>
+    <!-- Main Boom -->
+    <line x1="30" y1="30" x2="68" y2="2" stroke="#EF4444" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="40" y1="34" x2="68" y2="2" stroke="#F87171" stroke-width="2.5"/>
+    <!-- Lattice truss -->
+    <line x1="36" y1="24" x2="44" y2="30" stroke="#FECACA" stroke-width="1.5"/>
+    <line x1="44" y1="16" x2="52" y2="22" stroke="#FECACA" stroke-width="1.5"/>
+    <line x1="52" y1="8" x2="60" y2="14" stroke="#FECACA" stroke-width="1.5"/>
+    <!-- Cable & Heavy Hook -->
+    <line x1="68" y1="2" x2="68" y2="26" stroke="#A1A1AA" stroke-width="1.5" stroke-dasharray="2 2"/>
+    <polygon points="64,26 72,26 68,34" fill="#EF4444"/>
+    <path d="M68 34 C68 42 60 44 60 38 C60 36 62 34 64 36" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Brand Typography -->
+  <g transform="translate(86, 12)">
+    <text x="0" y="31" font-family="'Barlow', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="0.5"><tspan fill="#FFFFFF">SAINI </tspan><tspan fill="#EF4444">CRANE</tspan></text>
+    <text x="2" y="49" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.8" fill="#D4D4D8">HEAVY LIFTING SOLUTIONS</text>
+  </g>
+</svg>

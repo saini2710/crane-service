@@ -1,0 +1,11 @@
+/about-us.html /about.html 301
+/contact-us.html /contact.html 301
+/products.html /services.html 301
+/crane-heavy-lifting-services.html /railway-projects.html 301
+/telescopic-cranes-on-hire.html /flyover-bridge-construction.html 301
+/telescopic-boom-cranes-on-hire.html /flyover-bridge-construction.html 301
+/hydraulic-cranes-on-hire.html /industrial-construction-work.html 301
+/hydraulic-cranes-service-providers.html /industrial-construction-work.html 301
+/cranes-service-providers.html /industrial-construction-work.html 301
+/cranes-on-hire.html /all-terrain-crane-rental.html 301
+/mobile-cranes-on-hire.html /all-terrain-crane-rental.html 301
