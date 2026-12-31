@@ -216,14 +216,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const lightboxImg = document.getElementById('lightbox-img');
   const lightboxCaption = document.getElementById('lightbox-caption');
   const lightboxClose = document.getElementById('lightbox-close');
+  const lightboxTriggers = document.querySelectorAll('.gallery-item, .flyover-spotlight-featured');
 
-  if (galleryItems.length > 0 && lightbox && lightboxImg) {
-    galleryItems.forEach((item) => {
+  if (lightboxTriggers.length > 0 && lightbox && lightboxImg) {
+    lightboxTriggers.forEach((item) => {
       item.addEventListener('click', () => {
         const img = item.querySelector('img');
-        const title = item.querySelector('.gallery-title')?.textContent || '';
+        const title = item.querySelector('.gallery-title')?.textContent || img?.alt || '';
         if (img) {
           lightboxImg.src = img.src;
+          lightboxImg.alt = img.alt || title;
           if (lightboxCaption) lightboxCaption.textContent = title;
           lightbox.classList.add('active');
           document.body.style.overflow = 'hidden';
