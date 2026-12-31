@@ -18,10 +18,10 @@
 - **Experience:** 15+ years
 
 ## Core Services (4 Focus Areas)
-1. [Railway Projects & Track Work](https://www.sainicraneservice.in/railway-projects.html): ROB/RUB girder launching, track sleepers, FOB roofs, OHE gantries, and night-block lifting.
-2. [Road, Flyover & Bridge Construction](https://www.sainicraneservice.in/flyover-bridge-construction.html): Precast box/I/U girder unloading, tandem dual-crane lifts, pier caps, elevated corridors, and highway mobilization.
-3. [Industrial & Construction Work](https://www.sainicraneservice.in/industrial-construction-work.html): PEB warehouses, high-rise construction, pharma/API reactors, cement plant kilns, boilers, and electrical transformers.
-4. [All-Terrain Crane Rental (25T – 700T)](https://www.sainicraneservice.in/all-terrain-crane-rental.html): Daily, monthly, and turnkey project rental of hydraulic all-terrain cranes with 100+ meter boom reach and licensed operators.
+1. [Railway Projects & Track Work](https://sainicraneservice.work/railway-projects.html): ROB/RUB girder launching, track sleepers, FOB roofs, OHE gantries, and night-block lifting.
+2. [Road, Flyover & Bridge Construction](https://sainicraneservice.work/flyover-bridge-construction.html): Precast box/I/U girder unloading, tandem dual-crane lifts, pier caps, elevated corridors, and highway mobilization.
+3. [Industrial & Construction Work](https://sainicraneservice.work/industrial-construction-work.html): PEB warehouses, high-rise construction, pharma/API reactors, cement plant kilns, boilers, and electrical transformers.
+4. [All-Terrain Crane Rental (25T – 700T)](https://sainicraneservice.work/all-terrain-crane-rental.html): Daily, monthly, and turnkey project rental of hydraulic all-terrain cranes with 100+ meter boom reach and licensed operators.
 
 ## Major Companies Worked With
 - **Infrastructure & Roads:** L&T – Larsen & Toubro Ltd., NCC Limited, RKCPL Limited, Kalpataru
@@ -33,8 +33,8 @@
 Bachupally, Miyapur, Kukatpally, Patancheru, Jeedimetla, Bollaram, Medchal, Gachibowli, HITEC City, Outer Ring Road (ORR), Secunderabad, Shamshabad, Sangareddy, Greater Hyderabad, Telangana, and Andhra Pradesh / South India (for heavy project deployments).
 
 ## Canonical Pages
-- [Home](https://www.sainicraneservice.in/index.html)
-- [About Us](https://www.sainicraneservice.in/about.html)
-- [Our Work & Services](https://www.sainicraneservice.in/services.html)
-- [Project Gallery](https://www.sainicraneservice.in/gallery.html)
-- [Contact Us](https://www.sainicraneservice.in/contact.html)
+- [Home](https://sainicraneservice.work/index.html)
+- [About Us](https://sainicraneservice.work/about.html)
+- [Our Work & Services](https://sainicraneservice.work/services.html)
+- [Project Gallery](https://sainicraneservice.work/gallery.html)
+- [Contact Us](https://sainicraneservice.work/contact.html)

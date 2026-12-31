@@ -28,4 +28,4 @@ User-agent: Bingbot
 Allow: /
 
 # Canonical XML Sitemap
-Sitemap: https://www.sainicraneservice.in/sitemap.xml
+Sitemap: https://sainicraneservice.work/sitemap.xml
